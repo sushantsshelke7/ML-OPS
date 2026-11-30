@@ -1,4 +1,4 @@
 def greet():
-    print("Hello from base")
+    print("Hello from MASTER")
 
 greet()
